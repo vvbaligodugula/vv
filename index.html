@@ -1,153 +1,85 @@
 <!DOCTYPE html>
+
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Vishnu Vardhan Baligodugula</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="main.css">
 
-  <!-- Icons -->
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-</head>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<body>
+    <!-- Define title -->
+    <title>Vishnu Vardhan Baligodugula</title>
 
-<header>
-  <nav>
-    <div class="nav-center">
-      <button onclick="showPage('home')"><strong>Home</strong></button>
-      <button onclick="showPage('news')"><strong>News</strong></button>
-      <button onclick="showPage('publications')"><strong>Publications</strong></button>
-      <button onclick="showPage('about')"><strong>About Me</strong></button>
-      <button onclick="toggleTheme()" class="theme">🌙</button>
-    </div>
-  </nav>
-</header>
+    <!-- Include favicon. Use, e.g., https://favicon.io/ -->
+    <link rel="icon" type="image/png" href="favicon.png" sizes="32x32" />
 
-<main>
+    <!-- Include style sheets -->
+    <link rel="stylesheet" href="main.css" />
 
-<!-- HOME -->
-<section id="home" class="page active">
-  <img src="image.png" class="avatar">
+    <!-- Fonts from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;600&display=swap" rel="stylesheet" />
 
-  <h1>Hi, I’m Vishnu!</h1>
+    <!-- Load FontAwesome (for icons) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+    />
 
-  <p class="intro">
-    Ph.D. student in Computer Science at Wright State University.<br>
-    Research in Quantum Machine Learning and Distributed Optimization.
-  </p>
+    <!-- Load Academicons (for more icons) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.2/css/academicons.min.css"
+      integrity="sha512-KlJCpRsLf+KKu2VQa5vmRuClRFjxc5lXO03ixZt82HZUk41+1I0bD8KBSA0fY290ayMfWYI9udIqeOWSu1/uZg=="
+      crossorigin="anonymous"
+    />
+  </head>
 
-  <p class="intro">
-    Please feel free to get in touch! :)
-  </p>
+  <body>
+    <section id="content">
+      <!-- Avatar image -->
+      <img src="image.png" alt="Vishnu Vardhan Baligodugula" class="avatar" />
 
-  <div class="icons">
-    <a href="mailto:vvbaligodugula@gmail.com"><i class="fas fa-envelope"></i></a>
-    <a href="https://github.com/vvbaligodugula"><i class="fab fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/vishnu-vardhan-baligodugula/"><i class="fab fa-linkedin"></i></a>
-    <a href="https://scholar.google.com/citations?user=YOUR_ID"><i class="fas fa-graduation-cap"></i></a>
-  </div>
-</section>
+      <!-- Text -->
+      <h1>Hi, I'm Vishnu!</h1>
+      <p>
+        I am a Ph.D. student in Computer Science at Wright State University,
+        co-advised by Prof. Nella Ludlow and Prof. Fathi Amsaad.
+      </p>
+      <p>
+        My research is on distributed quantum computing, quantum job scheduling,
+        and secure, crosstalk-aware resource allocation. In our latest work, submitted to
+        ISCA 2026, we plan for each cross-module quantum gate whether to cut it or teleport it
+        with a just-in-time Bell pair, lowering modelled shot overhead by about 28% on rings
+        and 16% on lines. I also teach Quantum Computing as a graduate teaching assistant.
+      </p>
+      <p>
+        Please feel free to get in touch!
+      </p>
 
-<!-- NEWS -->
-<section id="news" class="page">
-  <h2>News</h2>
-  <ul>
-    <li><strong>2025:</strong> Paper accepted at <em>IEEE NAECON</em> on parallel k-means acceleration.</li>
-    <li><strong>2025:</strong> Paper accepted at <em>IEEE MWSCAS</em> on ML-driven beamforming.</li>
-    <li><strong>2025:</strong> Serving as reviewer for IEEE MWSCAS, NAECON, SATC, and ACDSA.</li>
-    <li><strong>2025:</strong> Awarded Graduate Research Fellowship, Wright State University.</li>
-    <li><strong>2024–2025:</strong> Research supported by U.S. Air Force ADMETE Program.</li>
-  </ul>
-</section>
-
-<!-- PUBLICATIONS -->
-<section id="publications" class="page">
-  <h2>Publications</h2>
-
-  <h3>Journal Articles</h3>
-  <ul>
-    <li>
-      <strong>Hardware-aware federated learning:</strong>
-      Optimizing differential privacy in distributed architectures.
-      <em>Electronics</em>, 2025.
-    </li>
-    <li>
-      <strong>Secure network segmentation in IIoT environments.</strong>
-      <em>Computing & AI Connect</em>, 2024.
-    </li>
-    <li>
-      <strong>Machine learning for polysiloxane-based polymer prediction.</strong>
-      <em>ACS Omega</em>, 2025.
-    </li>
-  </ul>
-
-  <h3>Conference Proceedings</h3>
-  <ul>
-    <li>
-      <strong>Multi-core acceleration of k-means.</strong>
-      IEEE NAECON, 2025 — Parallel clustering for high-dimensional data.
-    </li>
-    <li>
-      <strong>ML-driven optimization of adaptive beamforming.</strong>
-      IEEE MWSCAS, 2025.
-    </li>
-    <li>
-      <strong>Adaptive ensemble learning for fraud detection.</strong>
-      IEEE SATC, 2025.
-    </li>
-    <li>
-      <strong>Adaptive exon prediction using MN-LMF algorithms.</strong>
-      Springer, 2022.
-    </li>
-  </ul>
-</section>
-
-<!-- ABOUT -->
-<section id="about" class="page">
-  <h2>About Me</h2>
-
-  <p>
-    I am a Ph.D. student in Computer Science at Wright State University, Dayton, Ohio.
-    I am co-advised by <strong>Prof. Nella Ludlow</strong> and
-    <strong>Prof. Fathi Amsaad</strong>.
-  </p>
-
-  <p>
-    I received my <strong>M.S. in Computer Science</strong> from Wright State University (2023),
-    where my thesis focused on unsupervised and distributed machine learning for efficient
-    data clustering and prediction under Prof. Fathi Amsaad.
-  </p>
-
-  <p>
-    I earned my <strong>B.Tech. in Electronics and Communication Engineering</strong> from
-    KL University, India (2021), where I worked on adaptive exon prediction algorithms
-    under Prof. Md. Zia Ur Rahman.
-  </p>
-
-  <h3>Research Interests</h3>
-  <ul>
-    <li>Quantum Machine Learning</li>
-    <li>High-Dimensional Clustering</li>
-    <li>Distributed & Parallel Optimization</li>
-    <li>Computational Genomics</li>
-  </ul>
-</section>
-
-</main>
-
-<script>
-function showPage(id) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-}
-
-function toggleTheme() {
-  document.body.classList.toggle('dark');
-}
-</script>
-
-</body>
+      <!-- Icons -->
+      <ul class="icons">
+        <li>
+          <a href="https://www.wright.edu/" title="Institutional website"><i class="fas fa-university"></i></a>
+        </li>
+        <li>
+          <a href="mailto:vvbaligodugula@gmail.com" title="E-Mail"><i class="fas fa-envelope"></i></a>
+        </li>
+        <li>
+          <a href="https://github.com/vvbaligodugula" title="GitHub"><i class="fab fa-github"></i></a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/vishnu-vardhan-baligodugula/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </li>
+        <li>
+          <!-- TODO: replace YOUR_ID with your real Google Scholar ID -->
+          <a href="https://scholar.google.com/citations?user=YOUR_ID" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        </li>
+      </ul>
+    </section>
+  </body>
+ 
 </html>
